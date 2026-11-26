@@ -17,6 +17,7 @@ What I enjoy most is the engineering of the process: understanding how every ste
 - **[OpenlyAntigravity](https://github.com/LucassTml/OpenlyAntigravity)**: OpenCode plugin that uses your own Antigravity (`agy`) terminal as an agent, so no paid API keys are needed. `JavaScript`
 - **[Ressonância](https://ressonancia-one.vercel.app)**: Interactive encyclopedia of audio, psychoacoustics and IEMs (PT/EN), with dozens of Web Audio labs that process sound right in the browser. `TypeScript` `MDX` `Web Audio`
 - **[GenAI Text-to-SQL](https://github.com/LucassTml/GenAI-WebInterface-RocketLab-2026_2)**: Text-to-SQL agent over a Databricks gold layer, with guardrails, semantic search and a Streamlit UI. `Python` `LLMs`
+- **[Portfolio](https://lucasstml.github.io/lucas-melo/)**: My main portfolio site: minimal and black, with canvas animations, live GitHub data and pathfinding/sorting visualizers, plus my résumé as a [1996-style web page](https://lucasstml.github.io/lucas-melo/curriculo/) with no CSS or JS. `HTML` `CSS` `JS`
 - **[PortfolioXP](https://lucasstml.github.io/PortfolioXP/)**: Interactive Windows XP-style portfolio with windows, start menu, terminal and mini-games. `HTML` `CSS` `JS`
 - **[Overwatch-DataMeta](https://github.com/LucassTml/Overwatch-DataMeta)**: Interactive knowledge graph of Overwatch 2 heroes, counters and synergies. `D3.js` `NetworkX`
 - **[Tower Defense](https://github.com/LucassTml/Projeto-TowerDefense)**: Tower defense game built in Java with the Swing library. `Java`
@@ -47,4 +48,4 @@ What I enjoy most is the engineering of the process: understanding how every ste
 
 ### Contact
 
-[Email](mailto:lemt99@gmail.com) · [Portfolio](https://lucasstml.github.io/PortfolioXP/)
+[Email](mailto:lemt99@gmail.com) · [Portfolio](https://lucasstml.github.io/lucas-melo/) · [Résumé](https://lucasstml.github.io/lucas-melo/curriculo/) · [PortfolioXP](https://lucasstml.github.io/PortfolioXP/)
